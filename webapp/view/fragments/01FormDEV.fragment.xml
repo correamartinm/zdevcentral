@@ -1,0 +1,101 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Panel headerText="{i18n>lbl.title}">
+
+        <form:Form editable="true">
+
+            <form:layout>
+                <form:ColumnLayout columnsL="1" columnsXL="1" labelCellsLarge="1"/>
+            </form:layout>
+            <form:formContainers>
+
+                <form:FormContainer>
+                    <form:formElements>
+
+                        <form:FormElement label="{i18n>lbl.legajo}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input value="{NewRecordModel>/addDeveloper/Legajo}" submit="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.nombre}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input value="{NewRecordModel>/addDeveloper/Nombre}" submit="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.apellido}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input value="{NewRecordModel>/addDeveloper/Apellido}" submit="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+
+                        <form:FormElement label="{i18n>lbl.senority}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Select items="{appModel>/Senority}" change="onsubmit" selectedKey="{NewRecordModel>/addDeveloper/Seniority}">
+                                    <core:Item key="{appModel>key}" text="{appModel>text}" />
+                                </Select>
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.fechadeinicio}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <!-- <DatePicker dateValue="{NewRecordModel>/addDeveloper/FechaInicio}" change="onsubmit"/> -->
+                                <Input value="{NewRecordModel>/addDeveloper/FechaInicio}" submit="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.fechafin}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <!-- <DatePicker dateValue="{NewRecordModel>/addDeveloper/FechaFin}" change="onsubmit"/> -->
+                                <Input value="{NewRecordModel>/addDeveloper/FechaFin}" submit="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>title.relacionlaboral}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Select items="{appModel>/Relation}" change="onsubmit">
+                                    <core:Item key="{appModel>Codigo}" text="{appModel>Nombre}" />
+                                </Select>
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+
+                        <form:FormElement label="{i18n>lbl.observaciones}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <TextArea value="{NewRecordModel>/addDeveloper/Observaciones}" change="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+
+
+                    </form:formElements>
+
+                </form:FormContainer>
+
+                <!-- Fin de do Contenedor -->
+
+            </form:formContainers>
+        </form:Form>
+
+
+        <HBox justifyContent="SpaceBetween" class="sapUiTinyMarginTop">
+            <Button text="{i18n>btn.cancelar}" type="Reject" press="handleNewDeveloper"/>
+            <Button text="{i18n>btn.confirmar}" type="Emphasized" press="handleNewDeveloper" />
+        </HBox>
+
+
+
+    </Panel>
+
+</core:FragmentDefinition>

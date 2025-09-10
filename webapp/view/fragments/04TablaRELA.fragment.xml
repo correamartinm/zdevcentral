@@ -1,0 +1,71 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    xmlns="sap.m">
+
+    <Table id="RelationTable" busy="{appModel>/RelationAdd}" sticky="ColumnHeaders,HeaderToolbar" items="{path: 'appModel>/Relation' }" alternateRowColors="true" mode="SingleSelectMaster" selectionChange="onItemSelection" class="sapUiResponsiveContentPadding">
+
+        <layoutData>
+            <l:SplitterLayoutData size='{= ${appModel>/RelationAdd} ? "75%": "99%"}' resizable="false" />
+        </layoutData>
+        <headerToolbar>
+            <Toolbar enabled="{= ${appModel>/DevAdd} === false &amp;&amp;
+						 ${appModel>/RelationAdd} === false &amp;&amp;
+						 ${appModel>/PerformanceAdd} === false  &amp;&amp;
+						 ${appModel>/SkillAdd} === false}">
+                <content>
+                    <!-- <Text text=" Items ({appModel>/ActiveDataTableLength})" class="Bold" /> -->
+                    <SearchField value="{appModel>/FilterValue}" search="onFilterTable" width="25%" placeholder="{i18n>btn.buscar}" />
+                    <ToolbarSpacer />
+
+                    <ToolbarSeparator />
+                    <Button text="{i18n>btn.nuevo}" press="onNewRecordPanel" icon="sap-icon://add-employee"/>
+                    <Button text="{i18n>btn.editar}" press="onEditRecordPanel" icon="sap-icon://edit" enabled="{= ${appModel>/oPathRelationTable} !== '' }" />
+                    <Button text="{i18n>btn.borrar}" press="handleEliminar" icon="sap-icon://delete" enabled="{= ${appModel>/oPathRelationTable} !== '' }" />
+                    <ToolbarSeparator />
+                    <Button icon="sap-icon://refresh" press="onClearSelection" enabled="{= ${appModel>/oPathRelationTable} !== '' }" />
+
+                </content>
+            </Toolbar>
+
+        </headerToolbar>
+
+        <items>
+            <ColumnListItem>
+                <cells>
+                    <Text text="{appModel>Codigo}" />
+                    <Text text="{appModel>Tipo}" />
+                    <Text text="{appModel>Observaciones}"/>
+                    <Text text="{appModel>Descripcion}" />
+                </cells>
+            </ColumnListItem>
+        </items>
+        <columns>
+            <Column visible="false">
+                <header>
+                    <Label text="{i18n>lbl.codigo}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.tipo}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.observaciones}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.descripcion}" />
+                </header>
+            </Column>
+
+
+        </columns>
+    </Table>
+
+</core:FragmentDefinition>

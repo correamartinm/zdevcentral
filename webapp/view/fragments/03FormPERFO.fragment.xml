@@ -1,0 +1,87 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Panel headerText="{i18n>lbl.title}">
+
+        <form:Form editable="true">
+
+
+            <form:layout>
+                <form:ColumnLayout columnsL="1" columnsXL="1" labelCellsLarge="1"/>
+            </form:layout>
+            <form:formContainers>
+
+                <form:FormContainer>
+                    <form:formElements>
+
+                        <form:FormElement label="{i18n>lbl.codigo}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input enabled="false" value="{NewRecordModel>/addPerformance/Codigo}" submit="onsubmit"/>
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.recurso}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input value="{NewRecordModel>/addPerformance/Recurso}" submit="onsubmit" valueHelpIconSrc="sap-icon://search" valueHelpRequest="AVHD_Recurso" showValueHelp="true" showSuggestion="true" showClearIcon="true" placeholder="{i18n>tt.selecticon}" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.fecha}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input value="{NewRecordModel>/addPerformance/Fecha}" submit="onsubmit"/>
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.descripcion}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <TextArea value="{NewRecordModel>/addPerformance/ConceptoCompensacion/Descripcion}" change="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+
+                        <form:FormElement label="{i18n>lbl.observaciones}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <TextArea value="{NewRecordModel>/addPerformance/Observaciones}" change="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.evaluacion}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <RatingIndicator maxValue="5" class="sapUiSmallMarginBottom" value="{NewRecordModel>/addPerformance/Evaluacion}" change="onsubmit" />
+
+
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.responsable}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input value="{NewRecordModel>/addPerformance/Responsable}" type="Number" submit="onsubmit"/>
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                    </form:formElements>
+
+                </form:FormContainer>
+
+                <!-- Fin de do Contenedor -->
+
+            </form:formContainers>
+        </form:Form>
+
+        <HBox justifyContent="SpaceBetween" class="sapUiTinyMarginTop">
+            <Button text="{i18n>btn.cancelar}" type="Reject" press="handleNewPerformance"/>
+            <Button text="{i18n>btn.confirmar}" type="Emphasized" press="handleNewPerformance" />
+        </HBox>
+
+
+
+    </Panel>
+
+</core:FragmentDefinition>

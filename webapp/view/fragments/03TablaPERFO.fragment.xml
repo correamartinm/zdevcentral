@@ -1,0 +1,91 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    xmlns="sap.m">
+
+    <Table id="PerformanceTable" busy="{appModel>/PerformanceAdd}" sticky="ColumnHeaders,HeaderToolbar" items="{path: 'appModel>/Performance' }" mode="SingleSelectMaster" selectionChange="onItemSelection" alternateRowColors="true" class="sapUiResponsiveContentPadding">
+        <layoutData>
+            <l:SplitterLayoutData size='{= ${appModel>/PerformanceAdd} ? "75%": "99%"}' resizable="false" />
+        </layoutData>
+
+        <headerToolbar>
+            <Toolbar enabled="{= ${appModel>/DevAdd} === false &amp;&amp;
+						 ${appModel>/RelationAdd} === false &amp;&amp;
+						 ${appModel>/PerformanceAdd} === false  &amp;&amp;
+						 ${appModel>/SkillAdd} === false}">
+                <content>
+
+                    <SearchField value="{appModel>/FilterValue}" search="onFilterTable" width="25%" placeholder="{i18n>tt.perfo}" />
+                    <ToolbarSpacer />
+
+                    <ToolbarSeparator />
+                    <Button text="{i18n>btn.nuevo}" press="onNewRecordPanel" icon="sap-icon://add-employee"/>
+                    <Button text="{i18n>btn.editar}" press="onEditRecordPanel" icon="sap-icon://edit" enabled="{= ${appModel>/oPathPerformanceTable} !== '' }" />
+                    <Button text="{i18n>btn.borrar}" press="handleEliminar" icon="sap-icon://delete" enabled="{= ${appModel>/oPathPerformanceTable} !== '' }" />
+                    <ToolbarSeparator />
+                    <Button icon="sap-icon://refresh" press="onClearSelection" enabled="{= ${appModel>/oPathPerformanceTable} !== '' }" />
+
+                </content>
+            </Toolbar>
+
+        </headerToolbar>
+
+        <items>
+            <ColumnListItem>
+                <cells>
+                    <Text text="{appModel>Codigo}" />
+                    <Text text="{appModel>Recurso}" />
+                    <Text text="{appModel>Fecha}" />
+                    <Text text="{appModel>Observaciones}" />
+                    <Text text="{appModel>Descripcion}" />
+                    <RatingIndicator maxValue="5" class="sapUiSmallMarginBottom" value="{appModel>Evaluacion}" editable="false" />
+                    <Text text="{appModel>Responsable}" />
+                </cells>
+            </ColumnListItem>
+        </items>
+        <columns>
+            <Column visible="false" >
+                <header>
+                    <Label text="{i18n>lbl.codigo}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.recurso}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.fechaperiodo}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.observaciones}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.descripcion}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.evaluacion}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.responsable}" />
+                </header>
+            </Column>
+
+        </columns>
+    </Table>
+
+</core:FragmentDefinition>

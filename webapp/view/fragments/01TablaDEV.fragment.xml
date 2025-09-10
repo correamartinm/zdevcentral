@@ -1,0 +1,83 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    xmlns="sap.m">
+
+    <Table id="DevTable" busy="{appModel>/DevAdd}" class="sapUiResponsiveContentPadding" mode="SingleSelectMaster" selectionChange="onItemSelection" sticky="ColumnHeaders,HeaderToolbar" items="{path: 'appModel>/Developers' }" alternateRowColors="true">
+        <layoutData>
+            <l:SplitterLayoutData size='{= ${appModel>/DevAdd} ? "75%": "99%"}' resizable="false" />
+        </layoutData>
+
+        <headerToolbar>
+            <Toolbar enabled="{= ${appModel>/DevAdd} === false &amp;&amp;
+						 ${appModel>/RelationAdd} === false &amp;&amp;
+						 ${appModel>/PerformanceAdd} === false  &amp;&amp;
+						 ${appModel>/SkillAdd} === false}">
+                <content>
+
+                    <SearchField value="{appModel>/FilterValue}" search="onFilterTable" width="25%" placeholder="{i18n>tt.dev}" />
+                    <ToolbarSpacer />
+
+                    <ToolbarSeparator />
+                    <Button text="{i18n>btn.nuevo}" press="onNewRecordPanel" icon="sap-icon://add-employee"/>
+                    <Button text="{i18n>btn.editar}" press="onEditRecordPanel" icon="sap-icon://edit" enabled="{= ${appModel>/oPathDevTable} !== '' }" />
+                    <Button text="{i18n>btn.borrar}" press="handleEliminar" icon="sap-icon://delete" enabled="{= ${appModel>/oPathDevTable} !== '' }" />
+                    <ToolbarSeparator />
+                    <Button icon="sap-icon://refresh" press="onClearSelection" enabled="{= ${appModel>/oPathDevTable} !== '' }" />
+
+                </content>
+            </Toolbar>
+
+        </headerToolbar>
+
+
+        <items>
+            <ColumnListItem>
+                <cells>
+                    <Text text="{appModel>Legajo}" />
+                    <Text text="{appModel>Nombre} {appModel>Apellido}" />
+                    <Text text="{appModel>Seniority}" />
+                    <Text text="{appModel>FechaInicio}" />
+                    <Text text="{appModel>FechaFin}" />
+                    <Text text="{appModel>Observaciones}" />
+                </cells>
+            </ColumnListItem>
+        </items>
+        <columns>
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.legajo}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.nombre}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.senority}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.fechadeinicio}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.fechafin}" />
+                </header>
+            </Column>
+
+            <Column hAlign="Center">
+                <Label text="{i18n>lbl.observaciones}" />
+            </Column>
+        </columns>
+    </Table>
+
+
+</core:FragmentDefinition>

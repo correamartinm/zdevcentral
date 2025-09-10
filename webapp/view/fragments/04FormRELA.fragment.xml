@@ -1,0 +1,65 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Panel headerText="{i18n>lbl.title}">
+
+        <form:Form editable="true">
+
+
+            <form:layout>
+                <form:ColumnLayout columnsL="1" columnsXL="1" labelCellsLarge="1"/>
+            </form:layout>
+            <form:formContainers>
+
+                <form:FormContainer>
+                    <form:formElements>
+
+
+                        <form:FormElement label="{i18n>lbl.codigo}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input enabled="false" value="{NewRecordModel>/addRelation/Codigo}" type="Number" submit="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.tipo}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <Input value="{NewRecordModel>/addRelation/Tipo}" submit="onsubmit" />
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.observaciones}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <TextArea value="{NewRecordModel>/addRelation/Observaciones}" change="onsubmit"/>
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->
+
+                        <form:FormElement label="{i18n>lbl.descripcion}" class="sapUiTinyMarginTop">
+                            <form:fields>
+                                <TextArea value="{NewRecordModel>/addRelation/Descripcion}"  change="onsubmit"/>
+                            </form:fields>
+                        </form:FormElement>
+                        <!-- Fin Elemento -->                      
+
+                    </form:formElements>
+
+                </form:FormContainer>
+
+                <!-- Fin de do Contenedor -->
+
+            </form:formContainers>
+        </form:Form>
+
+
+        <HBox justifyContent="SpaceBetween" class="sapUiTinyMarginTop">
+            <Button text="{i18n>btn.cancelar}" type="Reject" press="handleNewRelation"/>
+            <Button text="{i18n>btn.confirmar}" type="Emphasized" press="handleNewRelation" />
+        </HBox>
+
+
+
+    </Panel>
+
+</core:FragmentDefinition>

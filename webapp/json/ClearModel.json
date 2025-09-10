@@ -1,0 +1,33 @@
+{
+  "addDeveloper": {
+    "Nombre": "",
+    "Apellido": "",
+    "Seniority": "",
+    "Legajo": "",
+    "FechaInicio": null,
+    "FechaFin": null,
+    "RelacionLaboralID": "",
+    "Observaciones": ""
+  },
+  "addSkill": {
+    "Codigo": null,
+    "Nombre": "",
+    "Certificado": false,
+    "Observaciones": "",
+    "Descripcion": ""
+  },
+  "addPerformance": {
+    "Codigo": null,
+    "Fecha": null,
+    "Observaciones": "",
+    "Descripcion": "",
+    "Evaluacion": "",
+    "Responsable": ""
+  },
+  "addRelation": {
+    "Codigo": null,
+    "Nombre": "",
+    "Observaciones": "",
+    "Descripcion": ""
+  }
+}

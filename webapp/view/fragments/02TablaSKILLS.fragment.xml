@@ -1,0 +1,79 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    xmlns="sap.m">
+
+    <Table id="SkillTable"  busy="{appModel>/SkillAdd}"  sticky="ColumnHeaders,HeaderToolbar" items="{path: 'appModel>/Skills' }" alternateRowColors="true" mode="SingleSelectMaster" selectionChange="onItemSelection" class="sapUiResponsiveContentPadding">
+
+        <layoutData>
+            <l:SplitterLayoutData size='{= ${appModel>/SkillAdd} ? "75%": "99%"}' resizable="false" />
+        </layoutData>
+        <headerToolbar>
+            <Toolbar enabled="{= ${appModel>/DevAdd} === false &amp;&amp;
+						 ${appModel>/RelationAdd} === false &amp;&amp;
+						 ${appModel>/PerformanceAdd} === false  &amp;&amp;
+						 ${appModel>/SkillAdd} === false}">
+                <content>
+
+                    <SearchField value="{appModel>/FilterValue}" search="onFilterTable" width="25%" placeholder="{i18n>tt.skills}" />
+                    <ToolbarSpacer />
+
+                    <ToolbarSeparator />
+                    <Button text="{i18n>btn.nuevo}" press="onNewRecordPanel" icon="sap-icon://add-employee"/>
+                    <Button text="{i18n>btn.editar}" press="onEditRecordPanel" icon="sap-icon://edit" enabled="{= ${appModel>/oPathSkillTable} !== '' }" />
+                    <Button text="{i18n>btn.borrar}" press="handleEliminar" icon="sap-icon://delete" enabled="{= ${appModel>/oPathSkillTable} !== '' }" />
+                    <ToolbarSeparator />
+                    <Button icon="sap-icon://refresh" press="onClearSelection" enabled="{= ${appModel>/oPathSkillTable} !== '' }" />
+
+                </content>
+            </Toolbar>
+
+        </headerToolbar>
+
+        <items>
+            <ColumnListItem>
+                <cells>
+                    <Text text="{appModel>Codigo}" />
+                    <Text text="{appModel>Nombre}" />
+                    <core:Icon color="green" src="sap-icon://sys-enter-2" visible="{appModel>Certificado}" />
+                    <Text text="{appModel>Descripcion}" />
+                    <Text text="{appModel>Observaciones}" />
+                </cells>
+            </ColumnListItem>
+        </items>
+        <columns>
+            <Column visible="false" width="100px">
+                <header>
+                    <Label text="{i18n>lbl.codigo}" />
+                </header>
+            </Column>
+
+            <Column width="170px">
+                <header>
+                    <Label text="{i18n>lbl.nombre}" />
+                </header>
+            </Column>
+
+            <Column width="100px" visible="false">
+                <header>
+                    <Label text="{i18n>lbl.certificado}" />
+                </header>
+            </Column>
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.descripcion}" />
+                </header>
+            </Column>
+
+
+            <Column >
+                <header>
+                    <Label text="{i18n>lbl.observaciones}" />
+                </header>
+            </Column>
+
+
+        </columns>
+    </Table>
+
+</core:FragmentDefinition>

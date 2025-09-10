@@ -1,0 +1,585 @@
+{
+  "SeleccionEliminar": [],
+  "DevAdd": false,
+  "SkillAdd": false,
+  "PerformanceAdd": false,
+  "RelationAdd": false,
+  "ActiveAppParameter": false,
+  "ActiveTabKey": "TABLERO",
+  "oPathDevTable": "",
+  "oPathRelationTable": "",
+  "oPathPerformanceTable": "",
+  "oPathSkillTable": "",
+  "ActiveFieldAdd": "addDeveloper",
+  "ActiveDataTable": "DevTable",
+  "ActiveDataTableLength": 0,
+  "ActiveEditRecord": false,
+  "Senority": [
+    {
+      "key": "Junior",
+      "text": "Junior"
+    },
+    {
+      "key": "Semi-Senior",
+      "text": "Semi-Senior"
+    },
+    {
+      "key": "Senior",
+      "text": "Senior"
+    }
+  ],
+  "Developers": [
+    {
+      "Nombre": "Juan",
+      "Apellido": "García",
+      "Seniority": "Junior",
+      "Legajo": "LEG0001",
+      "FechaInicio": "2018-03-12",
+      "FechaFin": "2021-06-15",
+      "Observaciones": "Observación del registro 1",
+      "Codigo": 4821
+    },
+    {
+      "Nombre": "María",
+      "Apellido": "López",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0002",
+      "FechaInicio": "2019-05-22",
+      "FechaFin": "2023-07-10",
+      "Observaciones": "Observación del registro 2",
+      "Codigo": 9374
+    },
+    {
+      "Nombre": "Pedro",
+      "Apellido": "Martínez",
+      "Seniority": "Senior",
+      "Legajo": "LEG0003",
+      "FechaInicio": "2017-01-10",
+      "FechaFin": "2020-09-18",
+      "Observaciones": "Observación del registro 3",
+      "Codigo": 1265
+    },
+    {
+      "Nombre": "Lucía",
+      "Apellido": "Pérez",
+      "Seniority": "Junior",
+      "Legajo": "LEG0004",
+      "FechaInicio": "2020-04-05",
+      "FechaFin": "2022-11-12",
+      "Observaciones": "Observación del registro 4",
+      "Codigo": 8472
+    },
+    {
+      "Nombre": "Andrés",
+      "Apellido": "Fernández",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0005",
+      "FechaInicio": "2016-08-20",
+      "FechaFin": "2021-02-28",
+      "Observaciones": "Observación del registro 5",
+      "Codigo": 3940
+    },
+    {
+      "Nombre": "Sofía",
+      "Apellido": "Gómez",
+      "Seniority": "Senior",
+      "Legajo": "LEG0006",
+      "FechaInicio": "2015-10-02",
+      "FechaFin": "2020-05-25",
+      "Observaciones": "Observación del registro 6",
+      "Codigo": 5621
+    },
+    {
+      "Nombre": "Carlos",
+      "Apellido": "Ruiz",
+      "Seniority": "Junior",
+      "Legajo": "LEG0007",
+      "FechaInicio": "2018-12-18",
+      "FechaFin": "2022-01-30",
+      "Observaciones": "Observación del registro 7",
+      "Codigo": 7789
+    },
+    {
+      "Nombre": "Ana",
+      "Apellido": "Torres",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0008",
+      "FechaInicio": "2019-07-11",
+      "FechaFin": "2023-02-19",
+      "Observaciones": "Observación del registro 8",
+      "Codigo": 2156
+    },
+    {
+      "Nombre": "Jorge",
+      "Apellido": "Ramírez",
+      "Seniority": "Senior",
+      "Legajo": "LEG0009",
+      "FechaInicio": "2017-02-03",
+      "FechaFin": "2021-08-14",
+      "Observaciones": "Observación del registro 9",
+      "Codigo": 6395
+    },
+    {
+      "Nombre": "Valentina",
+      "Apellido": "Morales",
+      "Seniority": "Junior",
+      "Legajo": "LEG0010",
+      "FechaInicio": "2020-06-09",
+      "FechaFin": "2024-03-21",
+      "Observaciones": "Observación del registro 10",
+      "Codigo": 8904
+    },
+    {
+      "Nombre": "Juan",
+      "Apellido": "Pérez",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0011",
+      "FechaInicio": "2018-01-14",
+      "FechaFin": "2022-12-10",
+      "Observaciones": "Observación del registro 11",
+      "Codigo": 4729
+    },
+    {
+      "Nombre": "María",
+      "Apellido": "Gómez",
+      "Seniority": "Senior",
+      "Legajo": "LEG0012",
+      "FechaInicio": "2016-03-08",
+      "FechaFin": "2020-11-07",
+      "Observaciones": "Observación del registro 12",
+      "Codigo": 6513
+    },
+    {
+      "Nombre": "Pedro",
+      "Apellido": "López",
+      "Seniority": "Junior",
+      "Legajo": "LEG0013",
+      "FechaInicio": "2019-09-01",
+      "FechaFin": "2023-05-02",
+      "Observaciones": "Observación del registro 13",
+      "Codigo": 5047
+    },
+    {
+      "Nombre": "Lucía",
+      "Apellido": "Ramírez",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0014",
+      "FechaInicio": "2017-11-21",
+      "FechaFin": "2021-09-30",
+      "Observaciones": "Observación del registro 14",
+      "Codigo": 3791
+    },
+    {
+      "Nombre": "Andrés",
+      "Apellido": "Morales",
+      "Seniority": "Senior",
+      "Legajo": "LEG0015",
+      "FechaInicio": "2015-04-16",
+      "FechaFin": "2019-07-25",
+      "Observaciones": "Observación del registro 15",
+      "Codigo": 8620
+    },
+    {
+      "Nombre": "Sofía",
+      "Apellido": "Martínez",
+      "Seniority": "Junior",
+      "Legajo": "LEG0016",
+      "FechaInicio": "2018-05-05",
+      "FechaFin": "2021-12-18",
+      "Observaciones": "Observación del registro 16",
+      "Codigo": 9462
+    },
+    {
+      "Nombre": "Carlos",
+      "Apellido": "Fernández",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0017",
+      "FechaInicio": "2019-10-14",
+      "FechaFin": "2024-01-27",
+      "Observaciones": "Observación del registro 17",
+      "Codigo": 2085
+    },
+    {
+      "Nombre": "Ana",
+      "Apellido": "García",
+      "Seniority": "Senior",
+      "Legajo": "LEG0018",
+      "FechaInicio": "2017-06-07",
+      "FechaFin": "2022-03-19",
+      "Observaciones": "Observación del registro 18",
+      "Codigo": 7531
+    },
+    {
+      "Nombre": "Jorge",
+      "Apellido": "Pérez",
+      "Seniority": "Junior",
+      "Legajo": "LEG0019",
+      "FechaInicio": "2020-09-22",
+      "FechaFin": "2023-11-30",
+      "Observaciones": "Observación del registro 19",
+      "Codigo": 6248
+    },
+    {
+      "Nombre": "Valentina",
+      "Apellido": "López",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0020",
+      "FechaInicio": "2018-12-12",
+      "FechaFin": "2021-10-28",
+      "Observaciones": "Observación del registro 20",
+      "Codigo": 8350
+    },
+    {
+      "Nombre": "Juan",
+      "Apellido": "Ruiz",
+      "Seniority": "Senior",
+      "Legajo": "LEG0021",
+      "FechaInicio": "2016-02-04",
+      "FechaFin": "2020-08-11",
+      "Observaciones": "Observación del registro 21",
+      "Codigo": 4732
+    },
+    {
+      "Nombre": "María",
+      "Apellido": "Morales",
+      "Seniority": "Junior",
+      "Legajo": "LEG0022",
+      "FechaInicio": "2019-07-19",
+      "FechaFin": "2023-09-14",
+      "Observaciones": "Observación del registro 22",
+      "Codigo": 5918
+    },
+    {
+      "Nombre": "Pedro",
+      "Apellido": "Fernández",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0023",
+      "FechaInicio": "2017-08-23",
+      "FechaFin": "2021-12-02",
+      "Observaciones": "Observación del registro 23",
+      "Codigo": 1864
+    },
+    {
+      "Nombre": "Lucía",
+      "Apellido": "Torres",
+      "Seniority": "Senior",
+      "Legajo": "LEG0024",
+      "FechaInicio": "2015-11-30",
+      "FechaFin": "2019-06-08",
+      "Observaciones": "Observación del registro 24",
+      "Codigo": 7429
+    },
+    {
+      "Nombre": "Andrés",
+      "Apellido": "Gómez",
+      "Seniority": "Junior",
+      "Legajo": "LEG0025",
+      "FechaInicio": "2018-04-27",
+      "FechaFin": "2022-10-15",
+      "Observaciones": "Observación del registro 25",
+      "Codigo": 3256
+    },
+    {
+      "Nombre": "Sofía",
+      "Apellido": "Ramírez",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0026",
+      "FechaInicio": "2019-01-09",
+      "FechaFin": "2023-05-29",
+      "Observaciones": "Observación del registro 26",
+      "Codigo": 9587
+    },
+    {
+      "Nombre": "Carlos",
+      "Apellido": "Martínez",
+      "Seniority": "Senior",
+      "Legajo": "LEG0027",
+      "FechaInicio": "2017-07-03",
+      "FechaFin": "2021-09-22",
+      "Observaciones": "Observación del registro 27",
+      "Codigo": 4921
+    },
+    {
+      "Nombre": "Ana",
+      "Apellido": "López",
+      "Seniority": "Junior",
+      "Legajo": "LEG0028",
+      "FechaInicio": "2020-05-11",
+      "FechaFin": "2024-02-17",
+      "Observaciones": "Observación del registro 28",
+      "Codigo": 8716
+    },
+    {
+      "Nombre": "Jorge",
+      "Apellido": "García",
+      "Seniority": "Semi-Senior",
+      "Legajo": "LEG0029",
+      "FechaInicio": "2018-09-15",
+      "FechaFin": "2022-07-05",
+      "Observaciones": "Observación del registro 29",
+      "Codigo": 3074
+    },
+    {
+      "Nombre": "Valentina",
+      "Apellido": "Fernández",
+      "Seniority": "Senior",
+      "Legajo": "LEG0030",
+      "FechaInicio": "2016-01-25",
+      "FechaFin": "2020-12-09",
+      "Observaciones": "Observación del registro 30",
+      "Codigo": 6843
+    }
+  ],
+  "Skills": [
+    {
+      "Codigo": 1,
+      "Certificado": false,
+      "Nombre": "ABAP Básico",
+      "Observaciones": "Fundamentos del lenguaje ABAP en SAP",
+      "Descripcion": "Conocimiento de sentencias básicas, estructuras y sintaxis del lenguaje ABAP"
+    },
+    {
+      "Codigo": 2,
+      "Certificado": false,
+      "Nombre": "ABAP Orientado a Objetos",
+      "Observaciones": "Uso de clases y métodos en ABAP",
+      "Descripcion": "Implementación de conceptos de POO en ABAP para reutilización y mantenimiento"
+    },
+    {
+      "Codigo": 3,
+      "Certificado": true,
+      "Nombre": "CDS Views",
+      "Observaciones": "Modelado de datos en ABAP CDS",
+      "Descripcion": "Creación de Core Data Services para exponer datos en SAP HANA y Fiori"
+    },
+    {
+      "Codigo": 4,
+      "Certificado": false,
+      "Nombre": "AMDP",
+      "Observaciones": "Procedimientos gestionados por ABAP",
+      "Descripcion": "Uso de ABAP Managed Database Procedures en SAP HANA"
+    },
+    {
+      "Codigo": 5,
+      "Certificado": false,
+      "Nombre": "OData v2",
+      "Observaciones": "Servicios OData para SAPUI5",
+      "Descripcion": "Creación y consumo de servicios OData versión 2"
+    },
+    {
+      "Codigo": 6,
+      "Certificado": true,
+      "Nombre": "OData v4",
+      "Observaciones": "Servicios OData modernos",
+      "Descripcion": "Implementación y consumo de servicios OData versión 4 en BTP"
+    },
+    {
+      "Codigo": 7,
+      "Certificado": false,
+      "Nombre": "SAPUI5 Básico",
+      "Observaciones": "Fundamentos del framework",
+      "Descripcion": "Creación de aplicaciones SAPUI5 con controles estándar"
+    },
+    {
+      "Codigo": 8,
+      "Certificado": false,
+      "Nombre": "SAPUI5 Avanzado",
+      "Observaciones": "Aplicaciones complejas",
+      "Descripcion": "Uso de fragmentos, custom controls y componentes en SAPUI5"
+    },
+    {
+      "Codigo": 9,
+      "Certificado": false,
+      "Nombre": "Fiori Elements",
+      "Observaciones": "Aplicaciones Fiori rápidas",
+      "Descripcion": "Generación de aplicaciones Fiori Elements basadas en anotaciones"
+    },
+    {
+      "Codigo": 10,
+      "Certificado": false,
+      "Nombre": "Fiori Freestyle",
+      "Observaciones": "Aplicaciones personalizadas",
+      "Descripcion": "Diseño de aplicaciones SAP Fiori freestyle con SAPUI5"
+    },
+    {
+      "Codigo": 11,
+      "Certificado": true,
+      "Nombre": "Gateway",
+      "Observaciones": "SAP NetWeaver Gateway",
+      "Descripcion": "Exposición de servicios OData en SAP Gateway"
+    },
+    {
+      "Codigo": 12,
+      "Certificado": false,
+      "Nombre": "BTP BAS",
+      "Observaciones": "SAP Business Application Studio",
+      "Descripcion": "Uso de BAS para desarrollo en SAP BTP"
+    },
+    {
+      "Codigo": 13,
+      "Certificado": false,
+      "Nombre": "CAP Model",
+      "Observaciones": "Cloud Application Programming",
+      "Descripcion": "Desarrollo de aplicaciones con CAP en SAP BTP"
+    },
+    {
+      "Codigo": 14,
+      "Certificado": false,
+      "Nombre": "Fiori Launchpad",
+      "Observaciones": "Configuración y administración",
+      "Descripcion": "Registro de tiles, catálogos y grupos en Launchpad"
+    },
+    {
+      "Codigo": 15,
+      "Certificado": false,
+      "Nombre": "BOPF",
+      "Observaciones": "Business Object Processing Framework",
+      "Descripcion": "Implementación de objetos de negocio con BOPF"
+    },
+    {
+      "Codigo": 16,
+      "Certificado": false,
+      "Nombre": "UI5 Routing",
+      "Observaciones": "Gestión de navegación",
+      "Descripcion": "Configuración de rutas y patrones de navegación en SAPUI5"
+    },
+    {
+      "Codigo": 17,
+      "Certificado": false,
+      "Nombre": "Fragmentos UI5",
+      "Observaciones": "Reutilización de vistas",
+      "Descripcion": "Uso de fragmentos XML en SAPUI5 para modularizar vistas"
+    },
+    {
+      "Codigo": 18,
+      "Certificado": false,
+      "Nombre": "Custom Controls",
+      "Observaciones": "Extensiones de UI5",
+      "Descripcion": "Desarrollo de controles personalizados en SAPUI5"
+    },
+    {
+      "Codigo": 19,
+      "Certificado": false,
+      "Nombre": "SAPUI5 Data Binding",
+      "Observaciones": "Conexión modelo-vista",
+      "Descripcion": "Implementación de binding unidireccional, bidireccional y de expresión"
+    },
+    {
+      "Codigo": 20,
+      "Certificado": false,
+      "Nombre": "Filtros y Sorters",
+      "Observaciones": "Gestión de listas en UI5",
+      "Descripcion": "Aplicación de filtros, rangos y ordenación en tablas UI5"
+    },
+    {
+      "Codigo": 21,
+      "Certificado": false,
+      "Nombre": "SAP EventBus",
+      "Observaciones": "Comunicación interna",
+      "Descripcion": "Uso del EventBus en aplicaciones SAPUI5 para intercambio de eventos"
+    },
+    {
+      "Codigo": 22,
+      "Certificado": false,
+      "Nombre": "Fiori Design Guidelines",
+      "Observaciones": "Buenas prácticas de UX",
+      "Descripcion": "Aplicación de las guías oficiales de diseño Fiori"
+    },
+    {
+      "Codigo": 23,
+      "Certificado": false,
+      "Nombre": "SAP Authentication",
+      "Observaciones": "Seguridad en aplicaciones",
+      "Descripcion": "Integración de autenticación en aplicaciones Fiori / BTP"
+    },
+    {
+      "Codigo": 24,
+      "Certificado": false,
+      "Nombre": "SAP Destinations",
+      "Observaciones": "Conexiones BTP",
+      "Descripcion": "Configuración de destinos en SAP BTP para consumir APIs externas"
+    },
+    {
+      "Codigo": 25,
+      "Certificado": false,
+      "Nombre": "SAP Workflow",
+      "Observaciones": "Automatización de procesos",
+      "Descripcion": "Uso de SAP Workflow en BTP para gestión de procesos"
+    },
+    {
+      "Codigo": 26,
+      "Certificado": false,
+      "Nombre": "SAP UI5 Adaptation",
+      "Observaciones": "Adaptation Projects",
+      "Descripcion": "Extensión de aplicaciones estándar con Adaptation Project"
+    },
+    {
+      "Codigo": 27,
+      "Certificado": false,
+      "Nombre": "Testing QUnit",
+      "Observaciones": "Pruebas unitarias en UI5",
+      "Descripcion": "Uso de QUnit y OPA5 para testeo de aplicaciones SAPUI5"
+    },
+    {
+      "Codigo": 28,
+      "Certificado": false,
+      "Nombre": "Git en BAS",
+      "Observaciones": "Control de versiones",
+      "Descripcion": "Uso de GitHub/GitLab desde SAP BAS para proyectos SAP"
+    },
+    {
+      "Codigo": 29,
+      "Certificado": false,
+      "Nombre": "SAP Cloud Connector",
+      "Observaciones": "Integración on-premise",
+      "Descripcion": "Configuración de SAP Cloud Connector para conexiones híbridas"
+    },
+    {
+      "Codigo": 30,
+      "Certificado": false,
+      "Nombre": "SAP Fiori Launchpad Plugin",
+      "Observaciones": "Extensión de Launchpad",
+      "Descripcion": "Creación de plugins para personalizar el comportamiento del Launchpad"
+    }
+  ],
+  "Relation": [
+    {
+      "Codigo": 1,
+      "Tipo": "Temporal",
+      "Observaciones": "",
+      "Descripcion": ""
+    },
+    {
+      "Codigo": 2,
+      "Tipo": "Nomina de Concentrix",
+      "Observaciones": "",
+      "Descripcion": ""
+    },
+    {
+      "Codigo": 3,
+      "Tipo": "Facturacion",
+      "Observaciones": "",
+      "Descripcion": ""
+    }
+  ],
+  "Performance": [
+    {
+      "Codigo": "1",
+      "Fecha": null,
+      "Recurso": "XXXXXX",
+      "Observaciones": "TEST 1",
+      "Descripcion": "",
+      "Evaluacion": null,
+      "Responsable": "JR"
+    },
+    {
+      "Codigo": "2",
+      "Fecha": null,
+      "Recurso": "XXXXXX",
+      "Observaciones": "Test",
+      "Descripcion": "",
+      "Evaluacion": null,
+      "Responsable": "JR"
+    }
+  ]
+}
